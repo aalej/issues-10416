@@ -1,5 +1,8 @@
 connectorId: default
 generate:
+  dartSdk:
+    outputDir: ../../test_app/lib/generated/dataconnect
+    package: openci_dataconnect
   adminNodeSdk:
     outputDir: ../../ts_functions/src/generated/dataconnect
     package: "@example/dataconnect-admin"
