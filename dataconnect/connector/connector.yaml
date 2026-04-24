@@ -1,0 +1,6 @@
+connectorId: default
+generate:
+  adminNodeSdk:
+    outputDir: ../../ts_functions/src/generated/dataconnect
+    package: "@example/dataconnect-admin"
+    packageJsonDir: ../../ts_functions

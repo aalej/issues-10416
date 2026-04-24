@@ -1,0 +1,20 @@
+{
+  "name": "ts_functions",
+  "version": "1.0.0",
+  "description": "",
+  "main": "dist/index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "tsc"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@example/dataconnect-admin": "file:src/generated/dataconnect",
+    "firebase-admin": "^13.8.0"
+  },
+  "devDependencies": {
+    "typescript": "^6.0.3"
+  }
+}

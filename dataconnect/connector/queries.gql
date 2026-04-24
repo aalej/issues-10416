@@ -1,0 +1,9 @@
+query GetInvitationByToken($token: String!) @auth(level: USER) {
+  invitations(where: { token: { eq: $token } }, limit: 1) {
+    id
+    email
+    status
+    expiresAt
+    createdAt
+  }
+}

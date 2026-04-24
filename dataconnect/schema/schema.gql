@@ -1,0 +1,14 @@
+enum InvitationStatus {
+  PENDING
+  ACCEPTED
+  EXPIRED
+}
+
+type Invitation @table(key: "id") {
+  id: UUID! @default(expr: "uuidV4()")
+  email: String! @index
+  token: String! @col(dataType: "text") @unique
+  status: InvitationStatus! @default(value: PENDING)
+  expiresAt: Timestamp!
+  createdAt: Timestamp! @default(expr: "request.time")
+}

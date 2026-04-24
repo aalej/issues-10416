@@ -1,0 +1,11 @@
+specVersion: "v1"
+serviceId: "test-dc-2"
+location: "us-central1"
+schema:
+  source: "./schema"
+  datasource:
+    postgresql:
+      database: "secure-db"
+      cloudSql:
+        instanceId: "test-iid"
+connectorDirs: ["./connector"]
