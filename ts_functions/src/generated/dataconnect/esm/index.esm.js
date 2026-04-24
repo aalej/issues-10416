@@ -1,11 +1,5 @@
 import { validateAdminArgs } from 'firebase-admin/data-connect';
 
-export const InvitationStatus = {
-  PENDING: "PENDING",
-  ACCEPTED: "ACCEPTED",
-  EXPIRED: "EXPIRED",
-}
-
 export const connectorConfig = {
   connector: 'default',
   serviceId: 'test-dc-2',
