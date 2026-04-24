@@ -26,6 +26,8 @@ Found 1 error in src/index.ts:3
 
 ## Notes
 
+### Admin Only
+
 Without the dart config:
 
 ```yaml
@@ -43,6 +45,8 @@ generate:
 The generated SDK correctly has the declaration for `InvitationStatus`
 
 <img src="./images/correct.png">
+
+### Admin + Dart
 
 With the dart config
 
