@@ -7,6 +7,11 @@ export type UUIDString = string;
 export type Int64String = string;
 export type DateString = string;
 
+export enum InvitationStatus {
+  PENDING = "PENDING",
+  ACCEPTED = "ACCEPTED",
+  EXPIRED = "EXPIRED",
+}
 
 export interface GetInvitationByTokenData {
   invitations: ({
