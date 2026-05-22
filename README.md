@@ -1,5 +1,9 @@
 # Repro for issue 10416
 
+## Status - fixed
+
+This issue may have been fixed on 15.18.0. The generated `ts_functions/src/generated/dataconnect/index.d.ts` now has a declation for `InvitationStatus`
+
 ## Versions
 
 firebase-tools: v15.15.0 <br>
@@ -14,6 +18,7 @@ node: v22.22.2 <br>
 2. Run `firebase dataconnect:sdk:generate`
 3. Run `cd ts_functions`
 4. Run `npm run build`
+
 ```
 src/index.ts:3:37 - error TS2339: Property 'InvitationStatus' does not exist on type 'typeof import("/PATH/10416/ts_functions/src/generated/dataconnect/index")'.
 
